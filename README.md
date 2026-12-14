@@ -2,7 +2,7 @@
 
 > [!IMPORTANT]
 > **Shipping a product with OBDb data?** Get in touch before you launch: email
-> support@clutch.engineering and join the [Pelican Discord](https://discord.gg/AdJNJqF5vC).
+> obdb@clutch.engineering and join the [Pelican Discord](https://discord.gg/AdJNJqF5vC).
 > See [Get in touch](#get-in-touch).
 
 This repository contains fallback signal set configurations for Honda vehicles. It serves as a default when specific Honda models do not have their own dedicated signal set definitions. The files are structured to provide basic functionality and can be used as a foundation for more specific vehicle implementations.
@@ -41,7 +41,7 @@ The OBDb is sponsored by Clutch Engineering, the makers of
 [Pelican](https://pelican.clutch.engineering). Anyone working on the OBDb or using its
 data should be in touch with us:
 
-- Email support@clutch.engineering with who you are, what you're building and which
+- Email obdb@clutch.engineering with who you are, what you're building and which
   vehicles it covers. If it's a product, please write before you launch it.
 - Join the [Pelican Discord](https://discord.gg/AdJNJqF5vC), where OBDb work is discussed.
 
