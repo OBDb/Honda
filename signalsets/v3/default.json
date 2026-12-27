@@ -118,12 +118,13 @@
   ]},
 { "hdr": "DA01", "rax": "01", "dbg": true, "cmd": {"22": "202C"}, "freq": 5,
   "signals": [
-    {"id": "HONDA_HVB_MOD_1A_T", "path": "Battery", "fmt": {"bix": 472,  "len": 16, "max": 215, "min": -40, "div": 10, "sign": true, "unit": "celsius" }, "name": "High voltage battery module 1A temperature"},
-    {"id": "HONDA_HVB_MOD_3A_T", "path": "Battery", "fmt": {"bix": 504,  "len": 16, "max": 215, "min": -40, "div": 10, "sign": true, "unit": "celsius" }, "name": "High voltage battery module 3A temperature"},
-    {"id": "HONDA_ECT_1",        "path": "Engine",  "fmt": {"bix": 1608, "len": 16, "max": 215, "min": -40, "div": 10, "sign": true, "unit": "celsius" }, "name": "Engine coolant temperature sensor 1",        "suggestedMetric": "engineCoolantTemperature"},
-    {"id": "HONDA_ECT_2",        "path": "Engine",  "fmt": {"bix": 1624, "len": 16, "max": 215, "min": -40, "div": 10, "sign": true, "unit": "celsius" }, "name": "Engine coolant temperature sensor 2",        "suggestedMetric": "engineCoolantTemperature"},
-    {"id": "HONDA_ECT_3",        "path": "Engine",  "fmt": {"bix": 1640, "len": 16, "max": 215, "min": -40, "div": 10, "sign": true, "unit": "celsius" }, "name": "Engine coolant temperature sensor 3",        "suggestedMetric": "engineCoolantTemperature"},
-    {"id": "HONDA_ECT_4",        "path": "Engine",  "fmt": {"bix": 1656, "len": 16, "max": 215, "min": -40, "div": 10, "sign": true, "unit": "celsius" }, "name": "Engine coolant temperature sensor 4",        "suggestedMetric": "engineCoolantTemperature"}
+    {"id": "HONDA_HVB_MOD_1A_T",      "path": "Battery", "fmt": {"bix": 472,  "len": 16, "max": 215, "min": -40, "div": 10, "sign": true, "unit": "celsius" }, "name": "High voltage battery module 1A temperature"},
+    {"id": "HONDA_HVB_MOD_2A_T_DA01", "path": "Battery", "fmt": {"bix": 488,  "len": 16, "max": 215, "min": -40, "div": 10, "sign": true, "unit": "celsius" }, "name": "High voltage battery module 2A temperature"},
+    {"id": "HONDA_HVB_MOD_3A_T",      "path": "Battery", "fmt": {"bix": 504,  "len": 16, "max": 215, "min": -40, "div": 10, "sign": true, "unit": "celsius" }, "name": "High voltage battery module 3A temperature"},
+    {"id": "HONDA_ECT_1",             "path": "Engine",  "fmt": {"bix": 1608, "len": 16, "max": 215, "min": -40, "div": 10, "sign": true, "unit": "celsius" }, "name": "Engine coolant temperature sensor 1",        "suggestedMetric": "engineCoolantTemperature"},
+    {"id": "HONDA_ECT_2",             "path": "Engine",  "fmt": {"bix": 1624, "len": 16, "max": 215, "min": -40, "div": 10, "sign": true, "unit": "celsius" }, "name": "Engine coolant temperature sensor 2",        "suggestedMetric": "engineCoolantTemperature"},
+    {"id": "HONDA_ECT_3",             "path": "Engine",  "fmt": {"bix": 1640, "len": 16, "max": 215, "min": -40, "div": 10, "sign": true, "unit": "celsius" }, "name": "Engine coolant temperature sensor 3",        "suggestedMetric": "engineCoolantTemperature"},
+    {"id": "HONDA_ECT_4",             "path": "Engine",  "fmt": {"bix": 1656, "len": 16, "max": 215, "min": -40, "div": 10, "sign": true, "unit": "celsius" }, "name": "Engine coolant temperature sensor 4",        "suggestedMetric": "engineCoolantTemperature"}
   ]},
 { "hdr": "DA0E", "rax": "0E", "dbg": true, "cmd": {"22": "2203"}, "freq": 1,
   "signals": [
